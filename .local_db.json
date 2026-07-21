@@ -1,0 +1,352 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "frank@franklucasjewelry.com",
+      "passwordHash": "$2b$10$UoW1iL39X1Q1eE4m3lP7fObT4m2V4o7W9l6E5r5Y5z5w5e5r5t5y",
+      "name": "Mohan Saina",
+      "role": "ADMIN",
+      "createdAt": "2026-06-13T19:38:18.787Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "title": "Custom VVS Diamond Pendant",
+      "category": "pendants",
+      "material": "18k Gold & VVS Diamonds",
+      "price": 4500,
+      "rating": 4.9,
+      "reviewsCount": 48,
+      "image": "/assets/images/495796722_17855245344426391_1865744983267983749_n.jpg",
+      "thumbnails": [
+        "/assets/images/495796722_17855245344426391_1865744983267983749_n.jpg"
+      ],
+      "description": "A custom-molded masterpiece crafted in-house. This VVS Diamond Pendant features hand-set, brilliant-cut VVS clarity diamonds encrusted on a stunning crowned skull motif, cast from solid 18k yellow gold. Each piece is polished to a mirror shine.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"stone\":\"Clarity VVS1, Color D-F Natural Diamonds (Total 4.5 Carats)\",\"setting\":\"Hand-set Micro Pave\",\"size\":\"55mm x 35mm\"}",
+      "care": "Avoid chemical cleaners. Clean using warm water, mild dish soap, and a very soft toothbrush. Dry thoroughly with a microfiber cloth."
+    },
+    {
+      "id": "prod-2",
+      "title": "18k Miami Cuban Link Chain",
+      "category": "chains",
+      "material": "18k Solid Yellow Gold",
+      "price": 3200,
+      "rating": 4.9,
+      "reviewsCount": 37,
+      "image": "/assets/images/495915671_1751273732121557_3256046164248814030_n.jpg",
+      "thumbnails": [
+        "/assets/images/495915671_1751273732121557_3256046164248814030_n.jpg"
+      ],
+      "description": "The gold standard of luxury streetwear. Our 18k Miami Cuban Link Chain is crafted from solid yellow gold links, hand-polished and fitted with a sleek, heavy-duty custom box lock with dual safety latches.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"width\":\"12mm\",\"length\":\"22 inches\",\"lock\":\"Custom fold-over box lock with safety latches\"}",
+      "care": "Store flat in a fabric-lined box. Clean with a gold polishing cloth to maintain the high-gloss mirror finish."
+    },
+    {
+      "id": "prod-3",
+      "title": "Custom 18k Gold Grillz",
+      "category": "grillz",
+      "material": "18k Gold (Set of 6)",
+      "price": 1850,
+      "rating": 4.8,
+      "reviewsCount": 29,
+      "image": "/assets/images/497435148_597443402699287_4382447146201741254_n.jpg",
+      "thumbnails": [
+        "/assets/images/497435148_597443402699287_4382447146201741254_n.jpg"
+      ],
+      "description": "Custom molded upper or lower set of 6 teeth grillz. Hand-crafted from premium solid 18k yellow gold, meticulously polished to deliver a blinding gold shine. Includes custom molding kit and step-by-step instructions for a perfect fit.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"fit\":\"Custom molded (includes dental impression kit)\",\"teethCount\":\"Set of 6 teeth (Upper or Lower)\",\"finish\":\"High-Polish Mirror Finish\"}",
+      "care": "Remove before eating, drinking, or sleeping. Wash with warm water and dry immediately. Do not use abrasive toothpaste."
+    },
+    {
+      "id": "prod-4",
+      "title": "Iced Out Royal Chronograph",
+      "category": "watches",
+      "material": "Moissanite & Stainless Steel",
+      "price": 9500,
+      "rating": 4.9,
+      "reviewsCount": 16,
+      "image": "/assets/images/497833627_1393279941815368_7853538822560960896_n.jpg",
+      "thumbnails": [
+        "/assets/images/497833627_1393279941815368_7853538822560960896_n.jpg"
+      ],
+      "description": "Make a statement that cannot be ignored. The Royal Chronograph features a custom iced-out bezel and integrated bracelet, fully hand-paved with high-dispersion VVS Moissanite stones that pass thermal diamond testers. Fitted with a precise Japanese automatic movement.",
+      "specs": "{\"movement\":\"Japanese Automatic Chronograph (42 Hour Power Reserve)\",\"stone\":\"VVS1 Moissanite Diamonds (Total 18.5 Carats)\",\"case\":\"316L Stainless Steel (41mm Diameter)\",\"waterResistance\":\"50 Meters (5 ATM)\"}",
+      "care": "Gently wipe with a damp microfiber cloth. Ensure the crown is fully screwed down before cleaning."
+    },
+    {
+      "id": "prod-5",
+      "title": "VVS Diamond Tennis Bracelet",
+      "category": "bracelets",
+      "material": "14k White Gold & Diamonds",
+      "price": 3800,
+      "rating": 4.9,
+      "reviewsCount": 22,
+      "image": "/assets/images/498699131_2986753871486070_5423507970220177199_n.jpg",
+      "thumbnails": [
+        "/assets/images/498699131_2986753871486070_5423507970220177199_n.jpg"
+      ],
+      "description": "A timeless classic modernized. Our VVS Diamond Tennis Bracelet is composed of a continuous, fluid line of matched round brilliant-cut VVS diamonds prong-set in solid 14k white gold. Seamless double-latch safety clasp.",
+      "specs": "{\"metal\":\"Solid 14k White Gold\",\"stone\":\"Matched Round Brilliant VVS2 Diamonds (Total 5.5 Carats)\",\"length\":\"7.25 inches\",\"closure\":\"Seamless double-latch safety lock\"}",
+      "care": "Clean regularly using a jewelry cleaning solution. Avoid contact with chlorine and abrasive surfaces."
+    },
+    {
+      "id": "prod-6",
+      "title": "Iced Out Custom Nameplate",
+      "category": "pendants",
+      "material": "14k Yellow Gold & VVS Diamonds",
+      "price": 2400,
+      "rating": 4.8,
+      "reviewsCount": 31,
+      "image": "/assets/images/499601723_1123628196153982_5964509621593198443_n.jpg",
+      "thumbnails": [
+        "/assets/images/499601723_1123628196153982_5964509621593198443_n.jpg"
+      ],
+      "description": "Represent your name in style. Our Custom Iced Out Nameplate features custom 3D script lettering paved with brilliant-cut VVS diamonds, framed with a high-polish solid 14k yellow gold border. Fits up to 8 characters.",
+      "specs": "{\"metal\":\"Solid 14k Yellow Gold\",\"stone\":\"VVS Clarity Diamonds (approx. 2.8 Carats depending on letters)\",\"lettering\":\"Custom 3D Script Font (up to 8 characters)\",\"bail\":\"Fits up to 10mm chains\"}",
+      "care": "Clean gently with warm, soapy water. Avoid pulling on the letters when cleaning."
+    },
+    {
+      "id": "prod-33",
+      "title": "Frank Lucas Signature VVS Crown Ring",
+      "category": "rings",
+      "material": "18k Gold & VVS Diamonds",
+      "price": 4800,
+      "rating": 5.0,
+      "reviewsCount": 4,
+      "image": "/assets/images/Image-13744.jpg",
+      "thumbnails": [
+        "/assets/images/Image-13744.jpg"
+      ],
+      "description": "A signature piece by Frank The Jeweler. Hand-cast solid 18k gold crown ring embellished with brilliant micro-pav\u00e9 VVS clarity diamonds.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"stone\":\"VVS1 Diamonds (2.4 Carats)\",\"setting\":\"Micro Pave\"}",
+      "care": "Wipe down with a polishing cloth after wearing."
+    },
+    {
+      "id": "prod-34",
+      "title": "Bespoke Emerald Cut Solitaire Ring",
+      "category": "engagement rings",
+      "material": "18k White Gold",
+      "price": 5200,
+      "rating": 5.0,
+      "reviewsCount": 6,
+      "image": "/assets/images/Image-21063.jpg",
+      "thumbnails": [
+        "/assets/images/Image-21063.jpg"
+      ],
+      "description": "Handcrafted bridal masterpiece featuring a clean emerald-cut center diamond framed by platinum prongs on a sleek 18k white gold band.",
+      "specs": "{\"metal\":\"Solid 18k White Gold\",\"stone\":\"GIA Certified Emerald Cut Diamond (1.8 Carats)\",\"setting\":\"4-Prong Solitaire\"}",
+      "care": "Clean in warm soapy water. Avoid harsh chemicals."
+    },
+    {
+      "id": "prod-35",
+      "title": "18k Gold Micro Pav\u00e9 Diamond Pendant",
+      "category": "pendants",
+      "material": "18k Yellow Gold & Diamonds",
+      "price": 3600,
+      "rating": 4.9,
+      "reviewsCount": 3,
+      "image": "/assets/images/Image-26128.jpg",
+      "thumbnails": [
+        "/assets/images/Image-26128.jpg"
+      ],
+      "description": "Custom molded initial pendant with microscope-aligned VVS diamonds set in warm 18k yellow gold.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"stone\":\"Natural Round Brilliant Diamonds (1.9 Carats)\",\"bail\":\"Fits up to 10mm chain\"}",
+      "care": "Store in a velvet pouch."
+    },
+    {
+      "id": "prod-36",
+      "title": "Frank Lucas Iced Out Royal Chronograph",
+      "category": "custom",
+      "material": "18k White Gold & VVS Diamonds",
+      "price": 16500,
+      "rating": 5.0,
+      "reviewsCount": 8,
+      "image": "/assets/images/Image-37869.jpg",
+      "thumbnails": [
+        "/assets/images/Image-37869.jpg"
+      ],
+      "description": "A showstopping luxury timepiece custom paved by Frank The Jeweler. Features seamless diamond bezel and bracelet paving with Swiss automatic movement.",
+      "specs": "{\"movement\":\"Swiss Automatic\",\"stone\":\"Matched VVS Diamonds (18.2 Carats)\",\"case\":\"41mm 18k White Gold\"}",
+      "care": "Clean gently with a soft microfiber cloth."
+    },
+    {
+      "id": "prod-37",
+      "title": "Frank Lucas Custom 18k Grillz Set",
+      "category": "custom",
+      "material": "18k Solid Gold",
+      "price": 2400,
+      "rating": 5.0,
+      "reviewsCount": 12,
+      "image": "/assets/images/Image-68485.jpg",
+      "thumbnails": [
+        "/assets/images/Image-68485.jpg"
+      ],
+      "description": "Custom dental-impression molded 18k solid gold grillz set. Hand-polished to a blinding mirror finish at 45265 Van Dyke Ave.",
+      "specs": "{\"metal\":\"Solid 18k Gold\",\"fit\":\"Custom Dental impression\",\"teethCount\":\"Top/Bottom set of 6\"}",
+      "care": "Rinse with warm water after wearing."
+    },
+    {
+      "id": "prod-38",
+      "title": "Heavy Miami Cuban Link Gold Chain",
+      "category": "necklaces",
+      "material": "18k Yellow Gold",
+      "price": 7800,
+      "rating": 4.9,
+      "reviewsCount": 5,
+      "image": "/assets/images/Image-69679.jpg",
+      "thumbnails": [
+        "/assets/images/Image-69679.jpg"
+      ],
+      "description": "Massive solid 18k yellow gold Cuban link chain with custom box lock and safety clasps.",
+      "specs": "{\"metal\":\"Solid 18k Yellow Gold\",\"width\":\"14mm\",\"length\":\"24 inches\",\"weight\":\"125 grams\"}",
+      "care": "Polish with gold cloth."
+    },
+    {
+      "id": "prod-39",
+      "title": "Masterpiece VVS Diamond Tennis Bracelet",
+      "category": "bracelets",
+      "material": "14k White Gold & VVS Diamonds",
+      "price": 5400,
+      "rating": 5.0,
+      "reviewsCount": 7,
+      "image": "/assets/images/Image-81459.jpg",
+      "thumbnails": [
+        "/assets/images/Image-81459.jpg"
+      ],
+      "description": "Continuous line of matched round brilliant VVS diamonds set in solid 14k white gold.",
+      "specs": "{\"metal\":\"Solid 14k White Gold\",\"stone\":\"Matched VVS Diamonds (6.5 Carats)\",\"length\":\"7.5 inches\"}",
+      "care": "Store flat in box."
+    },
+    {
+      "id": "prod-40",
+      "title": "Royal Sapphire & Diamond Halo Ring",
+      "category": "engagement rings",
+      "material": "18k White Gold",
+      "price": 4900,
+      "rating": 4.9,
+      "reviewsCount": 4,
+      "image": "/assets/images/Image-85552.jpg",
+      "thumbnails": [
+        "/assets/images/Image-85552.jpg"
+      ],
+      "description": "Vibrant royal blue center stone encircled by a micro-pav\u00e9 diamond halo and cathedral arches.",
+      "specs": "{\"metal\":\"Solid 18k White Gold\",\"stone\":\"Natural Sapphire (2.2 Carats) & Diamonds\",\"setting\":\"Halo Cathedral\"}",
+      "care": "Wipe with jewelry cloth."
+    },
+    {
+      "id": "prod-41",
+      "title": "Classic Solid Platinum Wedding Band",
+      "category": "wedding bands",
+      "material": "Solid 950 Platinum",
+      "price": 1600,
+      "rating": 5.0,
+      "reviewsCount": 3,
+      "image": "/assets/images/Image-87753.jpg",
+      "thumbnails": [
+        "/assets/images/Image-87753.jpg"
+      ],
+      "description": "Heavyweight comfort-fit wedding band cast in pure solid 950 platinum with a satin milgrain edge.",
+      "specs": "{\"metal\":\"Solid 950 Platinum\",\"width\":\"5mm\",\"fit\":\"Comfort Fit\"}",
+      "care": "Clean with mild soapy water."
+    },
+    {
+      "id": "prod-42",
+      "title": "Iced Out Custom Initial Pendant",
+      "category": "pendants",
+      "material": "14k Gold & Diamonds",
+      "price": 2900,
+      "rating": 4.8,
+      "reviewsCount": 5,
+      "image": "/assets/images/Image-92537.jpg",
+      "thumbnails": [
+        "/assets/images/Image-92537.jpg"
+      ],
+      "description": "Bold 3D initial motif iced out in brilliant round cut VVS diamonds on solid 14k gold.",
+      "specs": "{\"metal\":\"Solid 14k Yellow Gold\",\"stone\":\"VVS Diamonds (3.1 Carats)\",\"lettering\":\"Custom Initial\"}",
+      "care": "Clean gently with warm water."
+    },
+    {
+      "id": "prod-43",
+      "title": "Handcrafted Gold & Diamond Stud Earrings",
+      "category": "earrings",
+      "material": "14k White Gold & VVS Diamonds",
+      "price": 2100,
+      "rating": 5.0,
+      "reviewsCount": 6,
+      "image": "/assets/images/Image-93376.jpg",
+      "thumbnails": [
+        "/assets/images/Image-93376.jpg"
+      ],
+      "description": "High brilliance matched round VVS diamond studs in 4-prong white gold basket mounts.",
+      "specs": "{\"metal\":\"Solid 14k White Gold\",\"stone\":\"Matched VVS Diamonds (1.2 Carats)\",\"closure\":\"Screw Back Lock\"}",
+      "care": "Clean in warm soapy water."
+    },
+    {
+      "id": "prod-44",
+      "title": "Bespoke Marquise Diamond Solitaire",
+      "category": "engagement rings",
+      "material": "18k Rose Gold",
+      "price": 4300,
+      "rating": 4.9,
+      "reviewsCount": 4,
+      "image": "/assets/images/Image-94145.jpg",
+      "thumbnails": [
+        "/assets/images/Image-94145.jpg"
+      ],
+      "description": "Elongated marquise cut diamond solitaire set on a slim 18k rose gold band for maximum finger elegance.",
+      "specs": "{\"metal\":\"Solid 18k Rose Gold\",\"stone\":\"Marquise Cut Diamond (1.5 Carats)\",\"setting\":\"6-Prong V-Tip\"}",
+      "care": "Wipe with lint-free cloth."
+    },
+    {
+      "id": "prod-45",
+      "title": "Frank Lucas Presidential Luxury Watch",
+      "category": "custom",
+      "material": "18k Yellow Gold & VVS Diamonds",
+      "price": 19800,
+      "rating": 5.0,
+      "reviewsCount": 10,
+      "image": "/assets/images/Image-94566.jpg",
+      "thumbnails": [
+        "/assets/images/Image-94566.jpg"
+      ],
+      "description": "Custom presidential timepiece in solid 18k yellow gold with channel-set diamond bezel and paved center links.",
+      "specs": "{\"movement\":\"Swiss Automatic Movement\",\"stone\":\"VVS Diamonds (14.5 Carats)\",\"case\":\"40mm Solid 18k Yellow Gold\"}",
+      "care": "Ensure crown is tight before cleaning."
+    },
+    {
+      "id": "prod-46",
+      "title": "Bespoke Hand-Paved Cuban Link Bracelet",
+      "category": "bracelets",
+      "material": "14k Yellow Gold & VVS Diamonds",
+      "price": 6800,
+      "rating": 5.0,
+      "reviewsCount": 8,
+      "image": "/assets/images/Image-99612.jpg",
+      "thumbnails": [
+        "/assets/images/Image-99612.jpg"
+      ],
+      "description": "Full pav\u00e9 Miami Cuban link bracelet cast in solid 14k yellow gold with VVS micro-diamonds across every link.",
+      "specs": "{\"metal\":\"Solid 14k Yellow Gold\",\"stone\":\"VVS Diamonds (8.8 Carats)\",\"width\":\"12mm\",\"length\":\"8 inches\"}",
+      "care": "Store in original velvet case."
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-1",
+      "author": "Evelyn K.",
+      "rating": 5,
+      "date": "May 12, 2026",
+      "comment": "Breathtaking quality. The VVS diamonds sparkle like crazy under any light. The gold has a nice heavy weight."
+    },
+    {
+      "id": "rev-2",
+      "productId": "prod-3",
+      "author": "Marcus T.",
+      "rating": 5,
+      "date": "April 28, 2026",
+      "comment": "Custom work is outstanding. The grillz fit perfectly and the shine is insane."
+    }
+  ]
+}
